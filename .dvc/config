@@ -1,6 +1,6 @@
 [core]
-    remote = storage
-['remote "myremote"']
-    url = gdrive://1lwqBXN3eHZHYU7rtN1VxncpCpv0lp3KM
+    remote = origin
 ['remote "storage"']
-    url = gdrive://13dJooURa20UdMuR3jk8ffSCUDIVvkxbm
+    url = gdrive://1CI1-kQqwXNZ_VxZz81YemzPdWvpm9I00
+['remote "origin"']
+    url = https://dagshub.com/miltonrenteria/micropy_Olist.dvc
