@@ -10,3 +10,9 @@ versionMilton/.venv/
 versionMilton/mlartifacts/
 versionMilton/mlflow.db
 versionMilton/__pycache__/
+.venv/
+venv/
+.venv/
+venv/
+versionMilton/data/processed/olist_master_dataset.csv
+versionMilton/data/raw/olist_geolocation_dataset.csv
